@@ -1,0 +1,440 @@
+/* The Rockstar Files - estilos.css
+   Estilo Rockstar: fondo negro, amarillo y naranja, títulos condensados en mayúsculas. */
+
+/* Las fuentes se cargan desde aquí, así no hace falta agregar nada en el HTML.
+   Anton: títulos | Barlow: texto | Barlow Condensed: menú y botones */
+@import url("https://fonts.googleapis.com/css2?family=Anton&family=Barlow:ital,wght@0,400;0,500;0,600;1,400&family=Barlow+Condensed:wght@500;600;700&display=swap");
+
+:root {
+  --fondo: #000000;
+  --papel: #161616;
+  --texto: #f2f2f2;
+  --suave: #a8a8a8;
+  --acento: #fcaf17;
+  --acento-oscuro: #ffc84a;
+  --sobre-acento: #111111;
+  --dorado: #ff6a1a;
+  --borde: #2b2b2b;
+  --crema: #1f1a10;
+  --oscuro: #000000;
+  --header-bg: rgba(0, 0, 0, 0.92);
+  --brillo-1: rgba(252, 175, 23, 0.2);
+  --brillo-2: rgba(255, 106, 26, 0.14);
+  --sombra: 0 6px 18px rgba(0, 0, 0, 0.5);
+  --sombra-fuerte: 0 14px 30px rgba(0, 0, 0, 0.7);
+
+  --f-titulo: "Anton", Impact, "Arial Narrow Bold", sans-serif;
+  --f-texto: "Barlow", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-ui: "Barlow Condensed", "Barlow", system-ui, sans-serif;
+
+  --ancho: 720px;
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 70px;
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+  font-family: var(--f-texto);
+  font-size: 1.15rem;
+  line-height: 1.75;
+  color: var(--texto);
+  background: var(--fondo);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+}
+
+::selection {
+  background: var(--acento);
+  color: #111;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--f-titulo);
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin: 0 0 0.7rem;
+}
+
+h2 {
+  font-size: 2.3rem;
+}
+
+h2::after {
+  content: "";
+  display: block;
+  width: 64px;
+  height: 4px;
+  margin-top: 0.6rem;
+  border-radius: 2px;
+  background: linear-gradient(90deg, var(--acento), var(--dorado));
+}
+
+h3 {
+  font-size: 1.5rem;
+}
+
+p {
+  margin: 0 0 1.1rem;
+}
+
+.contenedor {
+  width: min(var(--ancho), 92%);
+  margin-inline: auto;
+}
+
+/* ---------- Encabezado ---------- */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--header-bg);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-bottom: 3px solid var(--acento);
+  font-family: var(--f-ui);
+}
+
+.header__barra {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 62px;
+}
+
+.logo {
+  font-family: var(--f-titulo);
+  font-size: 1.4rem;
+  font-weight: 400;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.logo i {
+  margin-right: 0.3rem;
+  color: var(--acento);
+}
+
+.nav a {
+  margin-left: 1.3rem;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--suave);
+  transition: color 0.2s;
+}
+
+.nav a:hover {
+  color: var(--acento);
+}
+
+.menu-toggle {
+  display: none;
+  padding: 0.4rem 0.7rem;
+  border: 1px solid var(--borde);
+  border-radius: 6px;
+  background: none;
+  color: var(--texto);
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  padding: 3.5rem 0 3rem;
+  background: var(--fondo);
+}
+
+.hero__etiqueta {
+  margin-bottom: 0.6rem;
+  font-family: var(--f-ui);
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--acento);
+}
+
+.hero h1 {
+  font-size: clamp(3rem, 12vw, 5.6rem);
+  line-height: 1.05;
+  color: var(--texto);
+}
+
+.hero__texto {
+  font-size: 1.25rem;
+  color: var(--suave);
+}
+
+.hero__img {
+  width: calc(100% - 10px);
+  aspect-ratio: 8 / 5;
+  margin: 1.8rem 0 2rem;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 10px 10px 0 var(--dorado), var(--sombra-fuerte);
+}
+
+.boton {
+  display: inline-block;
+  padding: 0.75rem 1.7rem;
+  border: none;
+  border-radius: 999px;
+  background: var(--acento);
+  color: var(--sobre-acento);
+  font-family: var(--f-ui);
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+  box-shadow: var(--sombra);
+  transition: background 0.2s, transform 0.2s;
+}
+
+.boton:hover {
+  background: var(--acento-oscuro);
+  transform: translateY(-2px);
+}
+
+/* ---------- Secciones ---------- */
+.seccion {
+  padding: 2.8rem 0;
+  border-top: 1px solid var(--borde);
+}
+
+.aviso {
+  padding: 0.9rem 1.1rem;
+  border-left: 4px solid var(--acento);
+  border-radius: 0 6px 6px 0;
+  background: var(--crema);
+  font-family: var(--f-ui);
+  font-size: 1.05rem;
+}
+
+.aviso i {
+  margin-right: 0.3rem;
+  color: var(--acento);
+}
+
+/* ---------- Cards ---------- */
+.card {
+  display: flex;
+  gap: 1.2rem;
+  margin-top: 1.4rem;
+  padding: 1rem;
+  border: 1px solid var(--borde);
+  border-left: 5px solid var(--acento);
+  border-radius: 10px;
+  background: var(--papel);
+  box-shadow: var(--sombra);
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+#red-dead .card {
+  border-left-color: var(--dorado);
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--sombra-fuerte);
+}
+
+.card img {
+  flex: none;
+  width: 190px;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.card__texto {
+  min-width: 0;
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+.card__texto h3 {
+  margin-bottom: 0.2rem;
+}
+
+.card__texto p {
+  margin-bottom: 0.5rem;
+}
+
+.card__meta {
+  font-family: var(--f-ui);
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  color: var(--acento);
+}
+
+.btn-mas {
+  padding: 0;
+  border: none;
+  background: none;
+  color: var(--acento);
+  font-family: var(--f-ui);
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.btn-mas:hover {
+  color: var(--acento-oscuro);
+}
+
+.card__extra {
+  margin-top: 0.6rem;
+  padding-top: 0.6rem;
+  border-top: 1px dashed var(--borde);
+  font-size: 0.95rem;
+}
+
+/* ---------- Formulario ---------- */
+.formulario {
+  font-family: var(--f-ui);
+  font-size: 1.05rem;
+}
+
+.formulario label {
+  display: block;
+  margin-bottom: 0.3rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.formulario input,
+.formulario textarea {
+  width: 100%;
+  margin-bottom: 1rem;
+  padding: 0.7rem 0.9rem;
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+  background: var(--papel);
+  color: var(--texto);
+  font: inherit;
+}
+
+.formulario input::placeholder,
+.formulario textarea::placeholder {
+  color: var(--suave);
+}
+
+.formulario input:focus,
+.formulario textarea:focus {
+  outline: none;
+  border-color: var(--acento);
+  box-shadow: 0 0 0 3px rgba(252, 175, 23, 0.25);
+}
+
+.formulario__estado {
+  margin: 0.8rem 0 0;
+  min-height: 1.5em;
+  color: var(--acento);
+}
+
+/* ---------- Footer ---------- */
+.footer {
+  padding: 2.2rem 0;
+  border-top: 4px solid var(--acento);
+  background: var(--oscuro);
+  font-family: var(--f-ui);
+  font-size: 1.05rem;
+  color: #cfcfcf;
+}
+
+.footer p {
+  margin-bottom: 0.7rem;
+}
+
+.footer a {
+  margin-right: 1.2rem;
+  color: var(--acento);
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+.footer__legal {
+  margin-bottom: 0;
+  font-size: 0.9rem;
+  color: #8f8f8f;
+}
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 700px) {
+  body {
+    font-size: 1.05rem;
+  }
+
+  h2 {
+    font-size: 1.9rem;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    padding: 0.5rem 4%;
+    border-bottom: 1px solid var(--borde);
+    background: var(--fondo);
+  }
+
+  .nav.abierto {
+    display: block;
+  }
+
+  .nav a {
+    display: block;
+    margin: 0;
+    padding: 0.75rem 0;
+  }
+
+  .card {
+    flex-direction: column;
+  }
+
+  .card img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 8 / 5;
+  }
+}
