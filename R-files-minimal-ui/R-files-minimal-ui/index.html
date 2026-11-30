@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The Rockstar Files: una guía de lectura sobre las sagas Grand Theft Auto y Red Dead Redemption.">
+  <title>The Rockstar Files</title>
+
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#fcaf17">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;1,400&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/estilos.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+
+  <!-- ENCABEZADO -->
+  <header class="header">
+    <div class="contenedor header__barra">
+      <a href="#inicio" class="logo"><i class="fa-solid fa-star"></i> The Rockstar Files</a>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <nav class="nav" id="menu" aria-label="Principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#acerca">Acerca</a>
+        <a href="#gta">GTA</a>
+        <a href="#red-dead">Red Dead</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+      <div class="contenedor">
+        <p class="hero__etiqueta">Explora los mundos de Rockstar Games</p>
+        <h1>The Rockstar Files</h1>
+        <p class="hero__texto">
+          Explora los universos de Grand Theft Auto y Red Dead Redemption: conoce sus historias,
+           descubre sus personajes y recorre los juegos que marcaron a toda una generación.
+        </p>
+        <img class="hero__img" src="img/hero.jpg" alt="RockstarGames">
+        <a href="#acerca" class="boton">Empezar a leer <i class="fa-solid fa-arrow-down"></i></a>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 1: ACERCA -->
+<section class="seccion" id="acerca">
+  <div class="contenedor">
+    <h2>¿De qué trata esta página?</h2>
+
+    <p>
+      The Rockstar Files es un proyecto escolar dedicado a explorar seis
+      videojuegos de Rockstar Games, estudio reconocido por sus mundos
+      abiertos, personajes memorables e historias envolventes. La página
+      reúne títulos de dos grandes sagas: Grand Theft Auto y Red Dead Redemption.
+    </p>
+
+    <p>
+      Desde las calles de las grandes ciudades hasta los paisajes del Viejo
+      Oeste, cada juego ofrece un universo único. Aquí podrás conocer sus
+      historias, descubrir sus características y explorar los títulos que
+      han dado vida a ambas sagas.
+    </p>
+
+        <p class="aviso">
+          <i class="fa-solid fa-triangle-exclamation"></i>
+          Estos juegos están clasificados para mayores de 18 años.
+        </p>
+      </div>
+    </section>
+
+<!-- SECCIÓN 2: GRAND THEFT AUTO -->
+<section class="seccion" id="gta">
+  <div class="contenedor">
+
+    <h2>Saga Grand Theft Auto</h2>
+
+    <p>
+      Grand Theft Auto es una saga de mundo abierto que explora ciudades
+      ficticias inspiradas en lugares reales. Cada entrega presenta una
+      historia propia, con personajes memorables y una mirada al mundo
+      del crimen, la sociedad y la libertad de explorar.
+    </p>
+
+    <!-- GTA III -->
+    <article class="card">
+      <img src="img/gta3.jpg" alt="Grand Theft Auto III" loading="lazy">
+
+      <div class="card__texto">
+        <h3>Grand Theft Auto III</h3>
+
+        <p class="card__meta">
+          <i class="fa-regular fa-calendar"></i> 2001 ·
+          <i class="fa-solid fa-location-dot"></i> Liberty City
+        </p>
+
+        <p>
+          Una revolución para la saga al trasladar la acción a un mundo
+          abierto completamente tridimensional.
+        </p>
+
+        <button type="button" class="btn-mas" aria-expanded="false">
+          Ver más <i class="fa-solid fa-chevron-down"></i>
+        </button>
+
+        <div class="card__extra" hidden>
+          <p><strong>Protagonista:</strong> Claude.</p>
+
+          <p>
+            <strong>Ambientación:</strong> Liberty City, una ciudad ficticia
+            inspirada principalmente en Nueva York.
+          </p>
+
+          <p><strong>Época:</strong> 2001.</p>
+
+          <p>
+            <strong>Innovaciones:</strong> llevó la fórmula de Grand Theft Auto
+            a un entorno abierto en 3D, con exploración libre, misiones
+            interconectadas, tráfico, peatones y una ciudad que podía
+            recorrerse a pie o en vehículos.
+          </p>
+        </div>
+      </div>
+    </article>
+
+
+    <!-- GTA SAN ANDREAS -->
+    <article class="card">
+      <img src="img/sanandreas.jpg"
+           alt="Grand Theft Auto: San Andreas"
+           loading="lazy">
+
+      <div class="card__texto">
+        <h3>GTA: San Andreas</h3>
+
+        <p class="card__meta">
+          <i class="fa-regular fa-calendar"></i> 2004 ·
+          <i class="fa-solid fa-location-dot"></i> San Andreas
+        </p>
+
+        <p>
+          Una aventura que combina tres grandes ciudades, zonas rurales,
+          desiertos y numerosas posibilidades de personalización.
+        </p>
+
+        <button type="button" class="btn-mas" aria-expanded="false">
+          Ver más <i class="fa-solid fa-chevron-down"></i>
+        </button>
+
+        <div class="card__extra" hidden>
+          <p><strong>Protagonista:</strong> Carl "CJ" Johnson.</p>
+
+          <p>
+            <strong>Ciudades:</strong> Los Santos, San Fierro y Las Venturas.
+          </p>
+
+          <p><strong>Época:</strong> 1992.</p>
+
+          <p>
+            <strong>Innovaciones:</strong> amplió enormemente la escala del
+            mundo abierto e incorporó estadísticas físicas que cambiaban
+            con el entrenamiento y la alimentación. También destacó por
+            la personalización de CJ, la natación, la escalada, las
+            modificaciones de vehículos y una gran variedad de actividades.
+          </p>
+        </div>
+      </div>
+    </article>
+
+
+    <!-- GTA V -->
+    <article class="card">
+      <img src="img/gta5.jpg" alt="Grand Theft Auto V" loading="lazy">
+
+      <div class="card__texto">
+        <h3>Grand Theft Auto V</h3>
+
+        <p class="card__meta">
+          <i class="fa-regular fa-calendar"></i> 2013 ·
+          <i class="fa-solid fa-location-dot"></i> Los Santos
+        </p>
+
+        <p>
+          Tres protagonistas, grandes atracos y un extenso mundo abierto
+          ambientado en una versión ficticia del sur de California.
+        </p>
+
+        <button type="button" class="btn-mas" aria-expanded="false">
+          Ver más <i class="fa-solid fa-chevron-down"></i>
+        </button>
+
+        <div class="card__extra" hidden>
+          <p>
+            <strong>Protagonistas:</strong> Michael De Santa,
+            Franklin Clinton y Trevor Philips.
+          </p>
+
+          <p>
+            <strong>Ambientación:</strong> Los Santos y el condado de Blaine.
+          </p>
+
+          <p><strong>Época:</strong> 2013.</p>
+
+          <p>
+            <strong>Innovaciones:</strong> introdujo tres protagonistas
+            intercambiables, permitiendo alternar entre sus vidas y
+            perspectivas. También destacó por sus atracos con distintas
+            estrategias, un mundo abierto diverso y una presentación
+            cinematográfica más elaborada.
+          </p>
+
+          <p>
+            <strong>Extra:</strong> GTA Online amplió la experiencia con
+            un mundo multijugador que continúa recibiendo contenido.
+          </p>
+        </div>
+      </div>
+    </article>
+
+
+    <!-- GTA VI -->
+    <article class="card">
+      <img src="img/gta6.jpg" alt="Grand Theft Auto VI" loading="lazy">
+
+      <div class="card__texto">
+        <h3>Grand Theft Auto VI</h3>
+
+        <p class="card__meta">
+          <i class="fa-regular fa-calendar"></i> 19 nov. 2026 ·
+          <i class="fa-solid fa-location-dot"></i> Leonida
+        </p>
+
+        <p>
+          Una nueva historia criminal protagonizada por Jason y Lucia,
+          ambientada en un estado inspirado en Florida y con el regreso
+          a Vice City.
+        </p>
+
+        <button type="button" class="btn-mas" aria-expanded="false">
+          Ver más <i class="fa-solid fa-chevron-down"></i>
+        </button>
+
+        <div class="card__extra" hidden>
+          <p><strong>Protagonistas:</strong> Jason Duval y Lucia Caminos.</p>
+
+          <p>
+            <strong>Ambientación:</strong> Leonida, un estado ficticio
+            inspirado en Florida.
+          </p>
+
+          <p><strong>Ciudad principal:</strong> Vice City.</p>
+
+          <p>
+            <strong>Lanzamiento:</strong> 19 de noviembre de 2026.
+          </p>
+
+          <p>
+            <strong>Características destacadas:</strong> presenta una pareja
+            de protagonistas, un mundo ambientado en una versión moderna
+            de Florida y una historia centrada en su relación y sus
+            actividades criminales. Los materiales oficiales también
+            muestran una mayor atención al detalle ambiental y a las
+            actividades de sus habitantes.
+          </p>
+
+          <p>
+            <strong>Plataformas anunciadas:</strong> PlayStation 5
+            y Xbox Series X | S.
+          </p>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+
+<!-- SECCIÓN 3: RED DEAD -->
+<section class="seccion" id="red-dead">
+  <div class="contenedor">
+
+    <h2>Saga Red Dead Redemption</h2>
+
+    <p>
+      Red Dead Redemption es una saga de acción y aventura ambientada
+      en los últimos años del Viejo Oeste estadounidense. Sus historias
+      exploran la lealtad, la justicia y la supervivencia en un mundo
+      que está cambiando con la llegada de una nueva era.
+    </p>
+
+    <!-- RED DEAD REDEMPTION -->
+    <article class="card">
+      <img src="img/rdr.jpg"
+           alt="Red Dead Redemption"
+           loading="lazy">
+
+      <div class="card__texto">
+        <h3>Red Dead Redemption</h3>
+
+        <p class="card__meta">
+          <i class="fa-regular fa-calendar"></i> 2010 ·
+          <i class="fa-solid fa-location-dot"></i> New Austin y Nuevo Paraíso
+        </p>
+
+        <p>
+          Un antiguo forajido debe perseguir a sus antiguos compañeros
+          mientras intenta recuperar su vida y su familia.
+        </p>
+
+        <button type="button" class="btn-mas" aria-expanded="false">
+          Ver más <i class="fa-solid fa-chevron-down"></i>
+        </button>
+
+        <div class="card__extra" hidden>
+          <p><strong>Protagonista:</strong> John Marston.</p>
+
+          <p><strong>Lanzamiento:</strong> 2010.</p>
+
+          <p><strong>Época:</strong> 1911.</p>
+
+          <p>
+            <strong>Ambientación:</strong> territorios ficticios
+            inspirados en el suroeste de Estados Unidos y México.
+          </p>
+
+          <p>
+            <strong>Innovaciones y características:</strong> destacó por
+            su sistema de honor, que refleja las decisiones del jugador,
+            y por el Dead Eye, una mecánica que permite ralentizar la
+            acción para apuntar con precisión. También incorporó duelos,
+            encuentros aleatorios y numerosas actividades relacionadas
+            con la vida en la frontera.
+          </p>
+
+          <p>
+            <strong>Contexto histórico:</strong> muestra el declive
+            del Viejo Oeste y la expansión de la ley y la modernidad.
+          </p>
+        </div>
+      </div>
+    </article>
+
+
+    <!-- RED DEAD REDEMPTION 2 -->
+    <article class="card">
+      <img src="img/rdr2.jpg"
+           alt="Red Dead Redemption 2"
+           loading="lazy">
+
+      <div class="card__texto">
+        <h3>Red Dead Redemption 2</h3>
+
+        <p class="card__meta">
+          <i class="fa-regular fa-calendar"></i> 2018 ·
+          <i class="fa-solid fa-location-dot"></i> Estados Unidos
+        </p>
+
+        <p>
+          Una historia de lealtad y supervivencia que sigue a una banda
+          de forajidos mientras intenta escapar de la ley.
+        </p>
+
+        <button type="button" class="btn-mas" aria-expanded="false">
+          Ver más <i class="fa-solid fa-chevron-down"></i>
+        </button>
+
+        <div class="card__extra" hidden>
+          <p><strong>Protagonista:</strong> Arthur Morgan.</p>
+
+          <p><strong>Lanzamiento:</strong> 2018.</p>
+
+          <p><strong>Época:</strong> 1899, antes de los acontecimientos del primer juego.</p>
+
+          <p>
+            <strong>Ambientación:</strong> una amplia región ficticia
+            inspirada en diferentes paisajes de Estados Unidos.
+          </p>
+
+          <p>
+            <strong>Innovaciones:</strong> amplió la interacción con el
+            mundo mediante conversaciones, encuentros dinámicos y
+            actividades cotidianas. Introdujo un campamento que evoluciona
+            con la banda, vínculos con los caballos y sistemas de honor
+            y condición física que enriquecen la experiencia.
+          </p>
+
+          <p>
+            <strong>Mundo abierto:</strong> destaca por la variedad de
+            fauna, los cambios climáticos, los comportamientos de los
+            habitantes y los numerosos detalles ambientales que hacen
+            que el mundo se sienta vivo.
+          </p>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+    <!-- CONTACTO -->
+    <section class="seccion" id="contacto">
+      <div class="contenedor">
+        <h2>Cuéntanos tu juego favorito</h2>
+        <p>Escríbenos cuál es tu juego favorito de Rockstar y por qué.</p>
+
+        <form class="formulario" id="formulario" novalidate>
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" placeholder="Tu nombre">
+
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" rows="4" placeholder="Mi juego favorito es..."></textarea>
+
+          <button type="submit" class="boton">Enviar <i class="fa-solid fa-paper-plane"></i></button>
+          <p class="formulario__estado" id="estadoForm" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="footer">
+    <div class="contenedor">
+      <p><i class="fa-solid fa-users"></i> Creado por: Yoed Oswaldo Balanzar Galeana, Baldomero Arrieta Covarrubias.</p>
+      <p>
+        <a href="https://www.rockstargames.com" target="_blank" rel="noopener"><i class="fa-solid fa-globe"></i> Sitio oficial de Rockstar</a>
+        <a href="https://www.youtube.com/@RockstarGames" target="_blank" rel="noopener"><i class="fa-brands fa-youtube"></i> YouTube</a>
+      </p>
+      <p class="footer__legal">
+        Proyecto escolar sin fines de lucro. Imágenes: © Rockstar Games, tomadas de
+        <a href="https://www.rockstargames.com" target="_blank" rel="noopener">rockstargames.com</a>
+        y usadas con fines educativos. Rockstar Games, Grand Theft Auto y Red Dead Redemption
+        son marcas de sus respectivos propietarios.
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>
